@@ -1,3 +1,31 @@
+services:
+    # JSON as monolog.formatter.json writes it, but with the stack trace of an exception.
+    # Without it an entry in the backend under System only names where it was thrown.
+    app.monolog.formatter.json:
+        class: Monolog\Formatter\JsonFormatter
+        calls:
+            - [ includeStacktraces, [ true ] ]
+
+    # Which action a request entry belongs to: route and controller in "extra". The route
+    # parameters stay out, they may carry tokens (password reset, share links).
+    app.monolog.processor.route:
+        class: Symfony\Bridge\Monolog\Processor\RouteProcessor
+        arguments:
+            $includeParams: false
+        tags:
+            - { name: monolog.processor }
+            - { name: kernel.event_subscriber }
+            - { name: kernel.reset, method: reset }
+
+    # Only the method: the URL brings the query string along, the IP is personal data.
+    app.monolog.processor.web:
+        class: Symfony\Bridge\Monolog\Processor\WebProcessor
+        arguments:
+            $extraFields: [ 'http_method' ]
+        tags:
+            - { name: monolog.processor }
+            - { name: kernel.event_subscriber }
+
 monolog:
     channels:
         - deprecation # Deprecations are logged in the dedicated "deprecation" channel when it exists
@@ -19,7 +47,7 @@ when@dev:
                 level: debug
                 channels: [ "!event" ]
                 # The backend under System reads this file, which only works as JSON
-                formatter: monolog.formatter.json
+                formatter: app.monolog.formatter.json
             console:
                 type: console
                 process_psr_3_messages: false
@@ -59,7 +87,7 @@ when@prod:
                 type: stream
                 path: '%kernel.logs_dir%/symfony.log'
                 level: warning
-                formatter: monolog.formatter.json
+                formatter: app.monolog.formatter.json
             console:
                 type: console
                 process_psr_3_messages: false
