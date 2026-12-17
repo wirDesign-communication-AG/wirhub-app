@@ -62,16 +62,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.0",
+            "version": "3.415.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4"
+                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4",
-                "reference": "cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/238ffa1d73839c50089a9615594dbdbcc0fd2d72",
+                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72",
                 "shasum": ""
             },
             "require": {
@@ -153,9 +153,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.1"
             },
-            "time": "2026-12-15T19:05:09+00:00"
+            "time": "2026-12-16T19:06:20+00:00"
         },
         {
             "name": "brick/math",
@@ -2335,16 +2335,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.19.0",
+            "version": "7.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324"
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
                 "shasum": ""
             },
             "require": {
@@ -2443,7 +2443,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.19.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
             },
             "funding": [
                 {
@@ -2459,7 +2459,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:25:19+00:00"
+            "time": "2026-12-17T00:46:39+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -4329,16 +4329,16 @@
         },
         {
             "name": "microsoft/microsoft-graph",
-            "version": "v3.12.0",
+            "version": "v3.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/microsoftgraph/msgraph-sdk-php.git",
-                "reference": "605ed64d2f3d64b74348509de031937cdf31f970"
+                "reference": "b7ad5c0ce93fce0c978f5fe6ff010df0ee27f848"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/microsoftgraph/msgraph-sdk-php/zipball/605ed64d2f3d64b74348509de031937cdf31f970",
-                "reference": "605ed64d2f3d64b74348509de031937cdf31f970",
+                "url": "https://api.github.com/repos/microsoftgraph/msgraph-sdk-php/zipball/b7ad5c0ce93fce0c978f5fe6ff010df0ee27f848",
+                "reference": "b7ad5c0ce93fce0c978f5fe6ff010df0ee27f848",
                 "shasum": ""
             },
             "require": {
@@ -4370,9 +4370,9 @@
             "homepage": "https://developer.microsoft.com/en-us/graph",
             "support": {
                 "issues": "https://github.com/microsoftgraph/msgraph-sdk-php/issues",
-                "source": "https://github.com/microsoftgraph/msgraph-sdk-php/tree/v3.12.0"
+                "source": "https://github.com/microsoftgraph/msgraph-sdk-php/tree/v3.13.0"
             },
-            "time": "2026-12-03T00:35:58+00:00"
+            "time": "2026-12-16T17:50:59+00:00"
         },
         {
             "name": "microsoft/microsoft-graph-core",
@@ -6739,16 +6739,16 @@
         },
         {
             "name": "scheb/2fa-backup-code",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-backup-code.git",
-                "reference": "8cbc983eb452151c7982329f6dc05fe22730cdf9"
+                "reference": "c2d255dff55382dddd73db7597d24257f295f5f8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-backup-code/zipball/8cbc983eb452151c7982329f6dc05fe22730cdf9",
-                "reference": "8cbc983eb452151c7982329f6dc05fe22730cdf9",
+                "url": "https://api.github.com/repos/scheb/2fa-backup-code/zipball/c2d255dff55382dddd73db7597d24257f295f5f8",
+                "reference": "c2d255dff55382dddd73db7597d24257f295f5f8",
                 "shasum": ""
             },
             "require": {
@@ -6782,7 +6782,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-backup-code/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-backup-code/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -6790,20 +6790,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-06T12:54:02+00:00"
+            "time": "2026-12-15T20:01:34+00:00"
         },
         {
             "name": "scheb/2fa-bundle",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-bundle.git",
-                "reference": "2cd26c40ab08d5173986bcea91037ab742b9a71b"
+                "reference": "79700c65f1b6170de8016a7f746a879cc242457e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/2cd26c40ab08d5173986bcea91037ab742b9a71b",
-                "reference": "2cd26c40ab08d5173986bcea91037ab742b9a71b",
+                "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/79700c65f1b6170de8016a7f746a879cc242457e",
+                "reference": "79700c65f1b6170de8016a7f746a879cc242457e",
                 "shasum": ""
             },
             "require": {
@@ -6855,7 +6855,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-bundle/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-bundle/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -6863,20 +6863,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-10T21:38:09+00:00"
+            "time": "2026-12-15T20:01:49+00:00"
         },
         {
             "name": "scheb/2fa-email",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-email.git",
-                "reference": "6ee15f1e65514cfcbdccb4811a12ff403df03534"
+                "reference": "b7f8c0434471a37b1cb564d896c5ac18a4235e92"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-email/zipball/6ee15f1e65514cfcbdccb4811a12ff403df03534",
-                "reference": "6ee15f1e65514cfcbdccb4811a12ff403df03534",
+                "url": "https://api.github.com/repos/scheb/2fa-email/zipball/b7f8c0434471a37b1cb564d896c5ac18a4235e92",
+                "reference": "b7f8c0434471a37b1cb564d896c5ac18a4235e92",
                 "shasum": ""
             },
             "require": {
@@ -6913,7 +6913,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-email/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-email/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -6921,20 +6921,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-06T12:54:02+00:00"
+            "time": "2026-12-15T20:01:34+00:00"
         },
         {
             "name": "scheb/2fa-google-authenticator",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-google-authenticator.git",
-                "reference": "7196800a76fed2ed4de4eadff024d60817ef33ce"
+                "reference": "4b87d30321626807f4c10267b9197d2bda51d79b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/7196800a76fed2ed4de4eadff024d60817ef33ce",
-                "reference": "7196800a76fed2ed4de4eadff024d60817ef33ce",
+                "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/4b87d30321626807f4c10267b9197d2bda51d79b",
+                "reference": "4b87d30321626807f4c10267b9197d2bda51d79b",
                 "shasum": ""
             },
             "require": {
@@ -6972,7 +6972,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-google-authenticator/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-google-authenticator/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -6980,11 +6980,11 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-06T12:54:02+00:00"
+            "time": "2026-12-15T20:01:34+00:00"
         },
         {
             "name": "scheb/2fa-trusted-device",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-trusted-device.git",
@@ -7029,7 +7029,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-trusted-device/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-trusted-device/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -13599,12 +13599,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wirDesign-communication-AG/wirhub.git",
-                "reference": "8d50e0332c83cab59799e923f823ed92de11c264"
+                "reference": "701d4cd35fb897f8f010c413d9f6e0b48bad56d6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/8d50e0332c83cab59799e923f823ed92de11c264",
-                "reference": "8d50e0332c83cab59799e923f823ed92de11c264",
+                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/701d4cd35fb897f8f010c413d9f6e0b48bad56d6",
+                "reference": "701d4cd35fb897f8f010c413d9f6e0b48bad56d6",
                 "shasum": ""
             },
             "require": {
@@ -13723,7 +13723,7 @@
                 "source": "https://github.com/wirDesign-communication-AG/wirhub/tree/v3.2.9",
                 "issues": "https://github.com/wirDesign-communication-AG/wirhub/issues"
             },
-            "time": "2026-12-16T12:35:12+00:00"
+            "time": "2026-12-17T10:25:43+00:00"
         },
         {
             "name": "wirdesign-communication-ag/wirhub-vcard-creator-bundle",
