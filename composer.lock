@@ -13599,12 +13599,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wirDesign-communication-AG/wirhub.git",
-                "reference": "a3aa0d90e72456d0f753a1e9c809806ee0f608f7"
+                "reference": "6155515a7a637f0d05a25c88c7bb6aaa3d0496e9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/a3aa0d90e72456d0f753a1e9c809806ee0f608f7",
-                "reference": "a3aa0d90e72456d0f753a1e9c809806ee0f608f7",
+                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/6155515a7a637f0d05a25c88c7bb6aaa3d0496e9",
+                "reference": "6155515a7a637f0d05a25c88c7bb6aaa3d0496e9",
                 "shasum": ""
             },
             "require": {
@@ -13723,7 +13723,7 @@
                 "source": "https://github.com/wirDesign-communication-AG/wirhub/tree/v3.2.9",
                 "issues": "https://github.com/wirDesign-communication-AG/wirhub/issues"
             },
-            "time": "2026-12-18T11:51:21+00:00"
+            "time": "2026-12-18T12:32:00+00:00"
         },
         {
             "name": "wirdesign-communication-ag/wirhub-vcard-creator-bundle",
