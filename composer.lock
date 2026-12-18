@@ -62,16 +62,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.1",
+            "version": "3.415.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72"
+                "reference": "293c414b9539b51b22e78f25f00c31ac62b665e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/238ffa1d73839c50089a9615594dbdbcc0fd2d72",
-                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/293c414b9539b51b22e78f25f00c31ac62b665e0",
+                "reference": "293c414b9539b51b22e78f25f00c31ac62b665e0",
                 "shasum": ""
             },
             "require": {
@@ -153,9 +153,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.2"
             },
-            "time": "2026-12-16T19:06:20+00:00"
+            "time": "2026-12-17T19:08:01+00:00"
         },
         {
             "name": "brick/math",
@@ -4731,16 +4731,16 @@
         },
         {
             "name": "open-telemetry/api",
-            "version": "1.13.0",
+            "version": "1.14.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opentelemetry-php/api.git",
-                "reference": "2dace793114f43ce879c15cbbd34411add11272d"
+                "reference": "e42f595438fee20ab1a8db97982d399093a5bd21"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opentelemetry-php/api/zipball/2dace793114f43ce879c15cbbd34411add11272d",
-                "reference": "2dace793114f43ce879c15cbbd34411add11272d",
+                "url": "https://api.github.com/repos/opentelemetry-php/api/zipball/e42f595438fee20ab1a8db97982d399093a5bd21",
+                "reference": "e42f595438fee20ab1a8db97982d399093a5bd21",
                 "shasum": ""
             },
             "require": {
@@ -4767,7 +4767,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "1.13.x-dev"
+                    "dev-main": "1.14.x-dev"
                 }
             },
             "autoload": {
@@ -4804,7 +4804,7 @@
                 "issues": "https://github.com/open-telemetry/opentelemetry-php/issues",
                 "source": "https://github.com/open-telemetry/opentelemetry-php"
             },
-            "time": "2026-11-26T01:07:02+00:00"
+            "time": "2026-12-17T22:27:21+00:00"
         },
         {
             "name": "open-telemetry/context",
@@ -4866,22 +4866,22 @@
         },
         {
             "name": "open-telemetry/sdk",
-            "version": "1.19.0",
+            "version": "1.20.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opentelemetry-php/sdk.git",
-                "reference": "39370f4fd2a5e567bd1742923bfeb408b29b0bc5"
+                "reference": "19eb6221478c2555b2a5642cf6ded826ea997d0d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opentelemetry-php/sdk/zipball/39370f4fd2a5e567bd1742923bfeb408b29b0bc5",
-                "reference": "39370f4fd2a5e567bd1742923bfeb408b29b0bc5",
+                "url": "https://api.github.com/repos/opentelemetry-php/sdk/zipball/19eb6221478c2555b2a5642cf6ded826ea997d0d",
+                "reference": "19eb6221478c2555b2a5642cf6ded826ea997d0d",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "nyholm/psr7-server": "^1.1",
-                "open-telemetry/api": "^1.11",
+                "open-telemetry/api": "^1.14",
                 "open-telemetry/context": "^1.4",
                 "open-telemetry/sem-conv": "^1.45.0",
                 "php": "^8.2",
@@ -4923,7 +4923,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "1.19.x-dev"
+                    "dev-main": "1.20.x-dev"
                 }
             },
             "autoload": {
@@ -4963,20 +4963,20 @@
                 "issues": "https://github.com/open-telemetry/opentelemetry-php/issues",
                 "source": "https://github.com/open-telemetry/opentelemetry-php"
             },
-            "time": "2026-12-04T01:41:45+00:00"
+            "time": "2026-12-17T22:27:21+00:00"
         },
         {
             "name": "open-telemetry/sem-conv",
-            "version": "1.45.1",
+            "version": "1.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opentelemetry-php/sem-conv.git",
-                "reference": "3d11ab7259c04b3622be7b3d17b15f6ce8f8956d"
+                "reference": "c0df07744b8c1f90bc25eb5b4b75515d0c3c07d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opentelemetry-php/sem-conv/zipball/3d11ab7259c04b3622be7b3d17b15f6ce8f8956d",
-                "reference": "3d11ab7259c04b3622be7b3d17b15f6ce8f8956d",
+                "url": "https://api.github.com/repos/opentelemetry-php/sem-conv/zipball/c0df07744b8c1f90bc25eb5b4b75515d0c3c07d0",
+                "reference": "c0df07744b8c1f90bc25eb5b4b75515d0c3c07d0",
                 "shasum": ""
             },
             "require": {
@@ -5020,7 +5020,7 @@
                 "issues": "https://github.com/open-telemetry/opentelemetry-php/issues",
                 "source": "https://github.com/open-telemetry/opentelemetry-php"
             },
-            "time": "2026-11-26T01:07:02+00:00"
+            "time": "2026-12-17T22:27:21+00:00"
         },
         {
             "name": "opis/json-schema",
@@ -13599,12 +13599,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wirDesign-communication-AG/wirhub.git",
-                "reference": "701d4cd35fb897f8f010c413d9f6e0b48bad56d6"
+                "reference": "4d3938c8e1483cd763843350f19f88b9599efa3b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/701d4cd35fb897f8f010c413d9f6e0b48bad56d6",
-                "reference": "701d4cd35fb897f8f010c413d9f6e0b48bad56d6",
+                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/4d3938c8e1483cd763843350f19f88b9599efa3b",
+                "reference": "4d3938c8e1483cd763843350f19f88b9599efa3b",
                 "shasum": ""
             },
             "require": {
@@ -13723,7 +13723,7 @@
                 "source": "https://github.com/wirDesign-communication-AG/wirhub/tree/v3.2.9",
                 "issues": "https://github.com/wirDesign-communication-AG/wirhub/issues"
             },
-            "time": "2026-12-17T10:25:43+00:00"
+            "time": "2026-12-18T08:59:25+00:00"
         },
         {
             "name": "wirdesign-communication-ag/wirhub-vcard-creator-bundle",
@@ -14842,16 +14842,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.6.3",
+            "version": "14.6.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf"
+                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
+                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
                 "shasum": ""
             },
             "require": {
@@ -14869,7 +14869,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.2"
+                "phpunit/phpunit": "^13.5.4"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -14907,7 +14907,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.3"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.4"
             },
             "funding": [
                 {
@@ -14923,7 +14923,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-16T08:50:00+00:00"
+            "time": "2026-12-17T15:01:45+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
