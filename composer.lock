@@ -7118,16 +7118,16 @@
         },
         {
             "name": "scssphp/source-span",
-            "version": "v1.1.0",
+            "version": "v1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scssphp/source-span.git",
-                "reference": "37d653206daf11da1ee60b333984101bc4c27ba2"
+                "reference": "81d30215236485a153bac6f3de4bc229ff3c5d2a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scssphp/source-span/zipball/37d653206daf11da1ee60b333984101bc4c27ba2",
-                "reference": "37d653206daf11da1ee60b333984101bc4c27ba2",
+                "url": "https://api.github.com/repos/scssphp/source-span/zipball/81d30215236485a153bac6f3de4bc229ff3c5d2a",
+                "reference": "81d30215236485a153bac6f3de4bc229ff3c5d2a",
                 "shasum": ""
             },
             "require": {
@@ -7137,8 +7137,8 @@
                 "php": ">=8.1"
             },
             "require-dev": {
-                "phpstan/phpstan": "^2.0",
-                "phpstan/phpstan-deprecation-rules": "^2.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-deprecation-rules": "^2.0.7",
                 "phpunit/phpunit": "^9.5.6",
                 "squizlabs/php_codesniffer": "~3.5",
                 "symfony/phpunit-bridge": "^6.4 || ^7.3 || ^8.0",
@@ -7171,9 +7171,9 @@
             ],
             "support": {
                 "issues": "https://github.com/scssphp/source-span/issues",
-                "source": "https://github.com/scssphp/source-span/tree/v1.1.0"
+                "source": "https://github.com/scssphp/source-span/tree/v1.1.1"
             },
-            "time": "2025-11-21T16:28:19+00:00"
+            "time": "2026-12-18T09:23:33+00:00"
         },
         {
             "name": "spomky-labs/otphp",
@@ -13599,12 +13599,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:wirDesign-communication-AG/wirhub.git",
-                "reference": "4d3938c8e1483cd763843350f19f88b9599efa3b"
+                "reference": "a3aa0d90e72456d0f753a1e9c809806ee0f608f7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/4d3938c8e1483cd763843350f19f88b9599efa3b",
-                "reference": "4d3938c8e1483cd763843350f19f88b9599efa3b",
+                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/a3aa0d90e72456d0f753a1e9c809806ee0f608f7",
+                "reference": "a3aa0d90e72456d0f753a1e9c809806ee0f608f7",
                 "shasum": ""
             },
             "require": {
@@ -13723,7 +13723,7 @@
                 "source": "https://github.com/wirDesign-communication-AG/wirhub/tree/v3.2.9",
                 "issues": "https://github.com/wirDesign-communication-AG/wirhub/issues"
             },
-            "time": "2026-12-18T08:59:25+00:00"
+            "time": "2026-12-18T11:51:21+00:00"
         },
         {
             "name": "wirdesign-communication-ag/wirhub-vcard-creator-bundle",
