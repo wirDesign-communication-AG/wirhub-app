@@ -98,7 +98,7 @@
         "symfony/rate-limiter": "^8.2",
         "symfony/runtime": "^8.2",
         "symfony/yaml": "^8.2",
-        "wirdesign-communication-ag/wirhub": "v3.2.9.x-dev",
+        "wirdesign-communication-ag/wirhub": "3.2.9",
         "wirdesign-communication-ag/wirhub-vcard-creator-bundle": "^1.0"
     },
     "scripts": {

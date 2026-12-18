@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9f8af936949889469d8fdb9f0c8e3643",
+    "content-hash": "bda79bf3c31a8eb5341bc3ec8872404d",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -677,29 +677,29 @@
         },
         {
             "name": "doctrine/collections",
-            "version": "2.6.0",
+            "version": "3.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/collections.git",
-                "reference": "7713da39d8e237f28411d6a616a3dce5e20d5de2"
+                "reference": "9cc6668eac8bea1b5f2f3d35e73b0e9370836d0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/collections/zipball/7713da39d8e237f28411d6a616a3dce5e20d5de2",
-                "reference": "7713da39d8e237f28411d6a616a3dce5e20d5de2",
+                "url": "https://api.github.com/repos/doctrine/collections/zipball/9cc6668eac8bea1b5f2f3d35e73b0e9370836d0c",
+                "reference": "9cc6668eac8bea1b5f2f3d35e73b0e9370836d0c",
                 "shasum": ""
             },
             "require": {
                 "doctrine/deprecations": "^1",
-                "php": "^8.1",
-                "symfony/polyfill-php84": "^1.30"
+                "php": "^8.4",
+                "symfony/polyfill-php86": "^1.36"
             },
             "require-dev": {
                 "doctrine/coding-standard": "^14",
                 "ext-json": "*",
                 "phpstan/phpstan": "^2.1.30",
                 "phpstan/phpstan-phpunit": "^2.0.7",
-                "phpunit/phpunit": "^10.5.58 || ^11.5.42 || ^12.4"
+                "phpunit/phpunit": "^12.4"
             },
             "type": "library",
             "autoload": {
@@ -743,7 +743,7 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/collections/issues",
-                "source": "https://github.com/doctrine/collections/tree/2.6.0"
+                "source": "https://github.com/doctrine/collections/tree/3.1.1"
             },
             "funding": [
                 {
@@ -759,7 +759,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-01-15T10:01:58+00:00"
+            "time": "2026-11-03T10:57:17+00:00"
         },
         {
             "name": "doctrine/common",
@@ -13595,16 +13595,16 @@
         },
         {
             "name": "wirdesign-communication-ag/wirhub",
-            "version": "v3.2.9.x-dev",
+            "version": "3.2.9",
             "source": {
                 "type": "git",
                 "url": "git@github.com:wirDesign-communication-AG/wirhub.git",
-                "reference": "6b6754ba7fc7d3156cbf759b4475d6d3109adef1"
+                "reference": "311147b44bcfd40f52b15d687a4e18720daefeec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/6b6754ba7fc7d3156cbf759b4475d6d3109adef1",
-                "reference": "6b6754ba7fc7d3156cbf759b4475d6d3109adef1",
+                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub/zipball/311147b44bcfd40f52b15d687a4e18720daefeec",
+                "reference": "311147b44bcfd40f52b15d687a4e18720daefeec",
                 "shasum": ""
             },
             "require": {
@@ -13723,25 +13723,25 @@
                 "source": "https://github.com/wirDesign-communication-AG/wirhub/tree/v3.2.9",
                 "issues": "https://github.com/wirDesign-communication-AG/wirhub/issues"
             },
-            "time": "2026-12-18T14:38:39+00:00"
+            "time": "2026-12-18T16:04:32+00:00"
         },
         {
             "name": "wirdesign-communication-ag/wirhub-vcard-creator-bundle",
-            "version": "1.0.3",
+            "version": "v1.0.5",
             "source": {
                 "type": "git",
                 "url": "git@github.com:wirDesign-communication-AG/wirhub-vcard-creator-bundle.git",
-                "reference": "b00ca319f4fcb25e8c6399538af35eeb9b6b09be"
+                "reference": "12c73584e4a14286dc7f6cbbc51fc7f9d8ba7d27"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub-vcard-creator-bundle/zipball/b00ca319f4fcb25e8c6399538af35eeb9b6b09be",
-                "reference": "b00ca319f4fcb25e8c6399538af35eeb9b6b09be",
+                "url": "https://api.github.com/repos/wirDesign-communication-AG/wirhub-vcard-creator-bundle/zipball/12c73584e4a14286dc7f6cbbc51fc7f9d8ba7d27",
+                "reference": "12c73584e4a14286dc7f6cbbc51fc7f9d8ba7d27",
                 "shasum": ""
             },
             "require": {
                 "chillerlan/php-qrcode": "^6.0",
-                "doctrine/collections": "^2.2",
+                "doctrine/collections": "^2.2 || ^3.0",
                 "doctrine/doctrine-bundle": "^3.3",
                 "doctrine/orm": "^3.7",
                 "ext-imagick": "*",
@@ -13805,10 +13805,10 @@
             ],
             "description": "wirDesign wirHub vCard Creator bundle",
             "support": {
-                "source": "https://github.com/wirDesign-communication-AG/wirhub-vcard-creator-bundle/tree/v1.0.3",
+                "source": "https://github.com/wirDesign-communication-AG/wirhub-vcard-creator-bundle/tree/v1.0.5",
                 "issues": "https://github.com/wirDesign-communication-AG/wirhub-vcard-creator-bundle/issues"
             },
-            "time": "2026-11-26T13:14:54+00:00"
+            "time": "2026-12-18T15:44:45+00:00"
         }
     ],
     "packages-dev": [
@@ -17632,9 +17632,7 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "wirdesign-communication-ag/wirhub": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
